@@ -1,0 +1,40 @@
+[2026-03-11T05:20:38.130517600+00:00] ensuring sandbox users offline=CodexSandboxOffline online=CodexSandboxOnline
+[2026-03-11T05:20:38.513002700+00:00] firewall rule configured name=codex_sandbox_offline_block_outbound protocol=256 LocalUserAuthorizedList=O:LSD:(A;;CC;;;S-1-5-21-603604231-785885224-712597492-1007)
+[2026-03-11 10:50:38.530 codex-windows-sandbox-setup.exe] setup binary completed
+[2026-03-11T05:20:38.553250500+00:00] read-acl-only mode: applying read ACLs
+[2026-03-11T05:20:38.555885500+00:00] granting read ACE to C:\Program Files\WindowsApps\OpenAI.Codex_26.306.996.0_x64__2p2nqsd0c76g0\app\resources for sandbox users
+[2026-03-11T05:20:38.556180+00:00] grant read ACE failed on C:\Program Files\WindowsApps\OpenAI.Codex_26.306.996.0_x64__2p2nqsd0c76g0\app\resources for sandbox_group: SetNamedSecurityInfoW failed: 5
+[2026-03-11T05:20:38.557370400+00:00] granting read ACE to C:\Users\manik\.codex for sandbox users
+[2026-03-11T05:20:38.712901100+00:00] granting read ACE to C:\Users\manik\.git for sandbox users
+[2026-03-11T05:20:39.582049+00:00] granting read ACE to C:\Users\manik\.gitconfig for sandbox users
+[2026-03-11T05:20:39.582725400+00:00] granting read ACE to C:\Users\manik\.node_repl_history for sandbox users
+[2026-03-11T05:20:39.583219100+00:00] granting read ACE to C:\Users\manik\.vscode for sandbox users
+[2026-03-11T05:20:41.025768700+00:00] granting read ACE to C:\Users\manik\AppData for sandbox users
+[2026-03-11T05:20:57.281096100+00:00] granting read ACE to C:\Users\manik\Contacts for sandbox users
+[2026-03-11T05:20:57.282355300+00:00] granting read ACE to C:\Users\manik\AppData\Local\Microsoft\Windows\INetCookies for sandbox users
+[2026-03-11T05:20:57.288190400+00:00] granting read ACE to C:\Users\manik\Documents for sandbox users
+[2026-03-11T05:20:57.290296+00:00] granting read ACE to C:\Users\manik\Downloads for sandbox users
+[2026-03-11T05:20:57.301051900+00:00] granting read ACE to C:\Users\manik\Favorites for sandbox users
+[2026-03-11T05:20:57.302938600+00:00] granting read ACE to C:\Users\manik\FirstTailwindCSS for sandbox users
+[2026-03-11T05:20:57.315290500+00:00] granting read ACE to C:\Users\manik\Links for sandbox users
+[2026-03-11T05:20:57.317078600+00:00] granting read ACE to C:\Users\manik\Music for sandbox users
+[2026-03-11T05:20:57.317880600+00:00] granting read ACE to C:\Users\manik\my-project for sandbox users
+[2026-03-11T05:20:57.325998+00:00] granting read ACE to C:\Users\manik\AppData\Roaming\Microsoft\Windows\Network Shortcuts for sandbox users
+[2026-03-11T05:20:57.327235400+00:00] granting read ACE to C:\Users\manik\NTUSER.DAT for sandbox users
+[2026-03-11T05:20:57.327714900+00:00] granting read ACE to C:\Users\manik\ntuser.dat.LOG1 for sandbox users
+[2026-03-11T05:20:57.328242200+00:00] granting read ACE to C:\Users\manik\ntuser.dat.LOG2 for sandbox users
+[2026-03-11T05:20:57.328728300+00:00] granting read ACE to C:\Users\manik\NTUSER.DAT{2c621bd4-bc3f-11ef-8802-82703655cf38}.TM.blf for sandbox users
+[2026-03-11T05:20:57.329595800+00:00] granting read ACE to C:\Users\manik\NTUSER.DAT{2c621bd4-bc3f-11ef-8802-82703655cf38}.TMContainer00000000000000000001.regtrans-ms for sandbox users
+[2026-03-11T05:20:57.330178300+00:00] granting read ACE to C:\Users\manik\NTUSER.DAT{2c621bd4-bc3f-11ef-8802-82703655cf38}.TMContainer00000000000000000002.regtrans-ms for sandbox users
+[2026-03-11T05:20:57.330614400+00:00] granting read ACE to C:\Users\manik\ntuser.ini for sandbox users
+[2026-03-11T05:20:57.331018200+00:00] granting read ACE to C:\Users\manik\OneDrive for sandbox users
+[2026-03-11T05:20:57.735666300+00:00] granting read ACE to C:\Users\manik\AppData\Roaming\Microsoft\Windows\Printer Shortcuts for sandbox users
+[2026-03-11T05:20:57.737131+00:00] granting read ACE to C:\Users\manik\AppData\Roaming\Microsoft\Windows\Recent for sandbox users
+[2026-03-11T05:20:57.748950300+00:00] granting read ACE to C:\Users\manik\Saved Games for sandbox users
+[2026-03-11T05:20:57.749764300+00:00] granting read ACE to C:\Users\manik\Searches for sandbox users
+[2026-03-11T05:20:57.751256600+00:00] granting read ACE to C:\Users\manik\AppData\Roaming\Microsoft\Windows\SendTo for sandbox users
+[2026-03-11T05:20:57.756071800+00:00] granting read ACE to C:\Users\manik\AppData\Roaming\Microsoft\Windows\Templates for sandbox users
+[2026-03-11T05:20:57.758161200+00:00] granting read ACE to C:\Users\manik\Videos for sandbox users
+[2026-03-11T05:20:57.759794400+00:00] read ACL run completed with errors: ["grant read ACE failed on C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.306.996.0_x64__2p2nqsd0c76g0\\app\\resources for sandbox_group: SetNamedSecurityInfoW failed: 5"]
+[2026-03-11T05:20:57.759858500+00:00] setup error: read ACL run had errors
+[2026-03-11 10:50:57.759 codex-windows-sandbox-setup.exe] setup error: read ACL run had errors

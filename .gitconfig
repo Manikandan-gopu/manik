@@ -1,0 +1,5 @@
+[user]
+	name = Manikandan-gopu
+	email = manikandank3011@gmail.com
+[core]
+	excludesfile = ~/.gitignore_global
